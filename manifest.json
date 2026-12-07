@@ -1,0 +1,8 @@
+{
+  "name": "Kadim Yaşam Sistemi",
+  "short_name": "Kadim Takvim",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef6fb",
+  "theme_color": "#0284c7"
+}
