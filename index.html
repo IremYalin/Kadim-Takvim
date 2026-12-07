@@ -879,5 +879,10 @@ function closeModal(id) { document.getElementById(id).classList.remove('open'); 
 applyTheme(state.config.theme);
 render();
 </script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
 </body>
 </html>
